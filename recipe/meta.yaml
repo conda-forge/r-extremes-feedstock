@@ -3,7 +3,7 @@
 
 package:
   name: r-extremes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 268f5d2b607437c49fd63f17978763bea6bfbc85c062ca3975e5550ce162e969
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
